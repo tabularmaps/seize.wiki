@@ -1,0 +1,4 @@
+- The site will be static, hosted using `gh-pages` from `docs` directory.
+- We use a Ruby script (Rakefile) to create the static site.
+- The configuration is stored in HOCON file(s). 
+- We assume UNVT is installed (through `equinox` probably).
