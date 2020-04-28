@@ -7,5 +7,12 @@ To implement *Section 3*, [`tabularmaps/8bit-tile`](https://github.com/tabularma
 
 Welcome to *Section 3*. Section 3 is free and open. 
 
+## About the project sections
+1. Data preparation and processing
+2. Publication as Carto Tile
+3. Preparation and development of the web-application for the 16 SDGs based on Web-Carto Service
+4. Integration of the web application for the SDGs in geospatial website
+5. Preparation of a 'how to' guide for UN partners and users consume Carto Tile and integrate with relevant statistical data based on ISO3CD
+
 ## About the name
 *seize* means 16 in French language, as far as I know. 
